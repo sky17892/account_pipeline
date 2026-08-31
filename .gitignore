@@ -1,0 +1,72 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Python packaging / build
+*.egg-info/
+.dist/
+build/
+dist/
+.eggs/
+pip-wheel-metadata/
+*.egg
+
+# IDE / editor settings
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Logs
+logs/
+*.log
+
+# Local data / generated outputs
+data/
+models/
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+
+# Database local files
+db/*.sqlite3
+db/*.db
+db/*.sqlite
+# Keep the schema file if needed
+!db/schema.sql
+
+# Environment secrets / local config
+.env
+.env.*
+*.local
+config.local.*
+
+# Coverage / test artifacts
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# MyPy / lint / type check
+.mypy_cache/
+.pyre/
+.ruff_cache/

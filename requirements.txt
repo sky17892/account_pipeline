@@ -1,0 +1,11 @@
+scikit-learn
+kiwipiepy
+rapidfuzz
+pdfplumber
+python-docx
+openpyxl
+pytesseract
+Pillow
+numpy
+streamlit
+pandas
